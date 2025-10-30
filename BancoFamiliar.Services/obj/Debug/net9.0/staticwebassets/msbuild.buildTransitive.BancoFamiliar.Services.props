@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/BancoFamiliar.Services.props" />
+</Project>

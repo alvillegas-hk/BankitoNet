@@ -1,0 +1,15 @@
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/bin/Debug/net9.0/BancoFamiliar.Core.deps.json
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/bin/Debug/net9.0/BancoFamiliar.Core.dll
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/bin/Debug/net9.0/BancoFamiliar.Core.pdb
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFamiliar.Core.csproj.AssemblyReference.cache
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFamiliar.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFamiliar.Core.AssemblyInfoInputs.cache
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFamiliar.Core.AssemblyInfo.cs
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFamiliar.Core.csproj.CoreCompileInputs.cache
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFam.E7A4A135.Up2Date
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFamiliar.Core.dll
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/refint/BancoFamiliar.Core.dll
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/BancoFamiliar.Core.pdb
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/obj/Debug/net9.0/ref/BancoFamiliar.Core.dll
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/bin/Debug/net9.0/BancoFamiliar.Commons.dll
+/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Core/bin/Debug/net9.0/BancoFamiliar.Commons.pdb

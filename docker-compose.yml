@@ -1,0 +1,22 @@
+﻿name: bancofamiliar.services
+
+services:
+  bancofamiliar.services:
+    image: bancofamiliar.services
+    build:
+      context: .
+      dockerfile: BancoFamiliar.Services/Dockerfile
+
+  postgres_db:
+    container_name: postgres_db_bf
+    image: postgres
+    restart: always
+    ports:
+      - "5435:5432"
+    env_file:
+      - .env-local
+    healthcheck:
+      test: [ "CMD", "pg_isready", "-U", "postgres" ]
+      interval: 5s
+      timeout: 5s
+      retries: 20

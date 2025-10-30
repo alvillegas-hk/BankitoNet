@@ -1,0 +1,21 @@
+# This is a generated file. Not intended for manual editing.
+services:
+  bancofamiliar.services:
+    build:
+      context: "/home/alfredo-villegas/RiderProjects/BancoFamiliar"
+      dockerfile: "BancoFamiliar.Services/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net9.0/BancoFamiliar.Services.dll"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "bancofamiliar.services:dev"
+    ports: []
+    volumes:
+    - "/home/alfredo-villegas/RiderProjects/BancoFamiliar/BancoFamiliar.Services:/app:rw"
+    - "/home/alfredo-villegas/RiderProjects/BancoFamiliar:/src:rw"
+    - "/home/alfredo-villegas/.nuget/packages:/home/app/.nuget/packages"
+    working_dir: "/app"

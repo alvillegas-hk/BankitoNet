@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/BancoFamiliar.Services.props" />
+</Project>
